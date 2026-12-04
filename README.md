@@ -8,13 +8,13 @@ A cosy pixel-art **virtual pet × raising sim** built as a static HTML5 app (no 
 
 ## Play online
 
-**https://delta030737-pixel.github.io/raise-kapingkapor/** — works on PC, Mac, phones and tablets; no sign-up. Saves stay in your own browser.
+**https://delta030737-pixel.github.io/shaman-raising-sim/** — works on PC, Mac, phones and tablets; no sign-up. Saves stay in your own browser.
 You can add it to your home screen (iOS: Share → Add to Home Screen; Android/Chrome: Install app); after the first visit it also works offline.
 
 ## Play locally
 
 ```bash
-cd raise-kapingkapor
+cd shaman-raising-sim
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
