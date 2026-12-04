@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-skin="teak">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raise Kapingkapor — เกมเลี้ยงหมอผี</title>
+<meta name="description" content="Raise Kapingkapor, a miniature shaman, for 100 days. A cosy pixel-art virtual pet and raising simulation.">
+<meta name="theme-color" content="#2a1a12">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kapingkapor">
+<link rel="stylesheet" href="styles/fonts.css">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<div id="app">
+  <section id="title">
+    <canvas class="title-bg" aria-hidden="true"></canvas>
+    <div class="title-art" aria-hidden="true">
+      <img class="circle" alt=""><img class="flame" alt=""><img class="ghosts" alt=""><img class="hero" alt="">
+    </div>
+    <div class="title-copy">
+      <h1 class="th">Raise Kapingkapor</h1>
+      <div class="en">เกมเลี้ยงหมอผี</div>
+      <p class="lead">The Master has business in the north. He left you Kapingkapor, a small copy of himself — and one hundred days to decide what kind of shaman it becomes.</p>
+      <div class="title-actions"></div>
+      <p class="credit">Character art from the supplied sheet · Everything runs in your browser · Saves stay on this device</p>
+    </div>
+  </section>
+
+  <section id="game" hidden>
+    <header class="hud" aria-label="Status bar"></header>
+    <aside class="rail-l plate" aria-label="Character and stats"></aside>
+    <main class="stage"><div class="scene" id="scene" data-period="morning"></div></main>
+    <section class="msgbox plate" aria-live="polite"><div class="msg-idle"></div><div id="dialog"></div></section>
+    <aside class="rail-r plate" aria-label="Commands"><div class="cmds"></div><div class="menu-h"><span>Menu</span></div><nav class="nav" aria-label="Menus"></nav></aside>
+  </section>
+
+  <div id="sheet" class="sheet-wrap"><div class="sheet" role="dialog" aria-modal="true" aria-label="Menu"></div></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="confirm"></div>
+</div>
+<script src="src/core/util.js"></script>
+<script src="src/config.js"></script>
+<script src="src/data/sprites.js"></script>
+<script src="src/data/pixelart.js"></script>
+<script src="src/data/items.js"></script>
+<script src="src/data/npcs.js"></script>
+<script src="src/data/lore.js"></script>
+<script src="src/data/events.js"></script>
+<script src="src/data/dialogue.js"></script>
+<script src="src/systems/state.js"></script>
+<script src="src/systems/core.js"></script>
+<script src="src/systems/character.js"></script>
+<script src="src/systems/events.js"></script>
+<script src="src/systems/quests.js"></script>
+<script src="src/systems/items.js"></script>
+<script src="src/systems/endings.js"></script>
+<script src="src/systems/save.js"></script>
+<script src="src/systems/game.js"></script>
+<script src="src/ui/audio.js"></script>
+<script src="src/ui/juice.js"></script>
+<script src="src/ui/textfx.js"></script>
+<script src="src/ui/scene.js"></script>
+<script src="src/ui/ui.js"></script>
+<script src="src/ui/screens.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
