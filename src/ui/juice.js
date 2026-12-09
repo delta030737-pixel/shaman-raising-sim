@@ -170,7 +170,7 @@
 
   // ------------------------------------------------------------ particles
   const COLORS = {
-    sparkle: ['#ffe58a', '#f2c84b', '#fff6d0'], heart: ['#f08fa8', '#e2557e', '#ff9fbf'], dust: ['#cdb88a', '#b39d6c', '#e8d9b4'],
+    sparkle: ['#ffe58a', '#f2c84b', '#fff6d0'], heart: ['#f08fa8', '#e2557e', '#ff9fbf'], dust: ['#8fb0a6', '#6f8a84', '#cfe8e0'],
     sweat: ['#8fd3ff', '#5fb4f0'], confetti: ['#c8423a', '#f2c84b', '#3f8f8a', '#8a63c9', '#5fa055', '#f08fa8'], coin: ['#f2c84b'],
     zzz: ['#f4efd2'], glyph: ['#5b3f8f', '#2c4a86', '#8a2a2a'], spirit: ['#c4a8ee', '#8a63c9', '#e6dcff'], speed: ['#fff8ea'],
     petal: ['#f6b6c8', '#ffd7e2', '#fff'],
@@ -224,7 +224,7 @@
         kind: evening ? 'firefly' : 'mote', amb: true,
         x: rect.left + rect.width * (evening ? Math.random() : 0.45 + Math.random() * 0.4), y: rect.top + rect.height * (0.25 + Math.random() * 0.6),
         vx: (Math.random() - 0.5) * 14, vy: -6 - Math.random() * 10, g: 0, life: 0, max: 4 + Math.random() * 3,
-        c: evening ? '#d8ff8a' : per === 'afternoon' ? '#ffd9a0' : '#fff6d0', ph: Math.random() * 6,
+        c: evening ? '#6dffb0' : per === 'afternoon' ? '#ffd9a0' : '#c8fff0', ph: Math.random() * 6,
       });
     }
   };
@@ -249,7 +249,7 @@
         ctx.save(); ctx.beginPath(); ctx.rect(rect.left, rect.top, rect.width, rect.height); ctx.clip();
         const tw = p.kind === 'firefly' ? 0.5 + 0.5 * Math.sin(p.life * 4 + p.ph) : 0.6;
         ctx.globalAlpha = alpha * tw;
-        if (p.kind === 'firefly') { ctx.fillStyle = 'rgba(216,255,138,0.25)'; ctx.fillRect(Math.round(p.x) - 4, Math.round(p.y) - 4, 9, 9); }
+        if (p.kind === 'firefly') { ctx.fillStyle = 'rgba(109,255,176,0.25)'; ctx.fillRect(Math.round(p.x) - 4, Math.round(p.y) - 4, 9, 9); }
         ctx.fillStyle = p.c; ctx.fillRect(Math.round(p.x), Math.round(p.y), PX - 1, PX - 1);
         ctx.restore();
         continue;

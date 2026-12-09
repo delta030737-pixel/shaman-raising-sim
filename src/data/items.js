@@ -41,11 +41,11 @@
   // Home slots: where decorations can go in the room scene (percent positions of the room).
   SRS.DECOR_SLOTS = [
     { id: 'ceiling', type: 'ceiling', label: 'Ceiling', x: 30, y: 4, w: 8 },
-    { id: 'wallL', type: 'wall', label: 'Above the dresser', x: 10, y: 30, w: 10 },
-    { id: 'wallR', type: 'wall', label: 'Above the futon', x: 87, y: 30, w: 10 },
-    { id: 'window', type: 'window', label: 'Window sill', x: 60, y: 40, w: 6 },
-    { id: 'shelfL', type: 'shelf', label: 'Shelf (left)', x: 25, y: 44, w: 7 },
-    { id: 'shelfR', type: 'shelf', label: 'Shelf (right)', x: 40.5, y: 44, w: 7 },
+    { id: 'wallL', type: 'wall', label: 'Above the desk', x: 10, y: 30, w: 10 },
+    { id: 'wallR', type: 'wall', label: 'Above the bunk', x: 87, y: 30, w: 10 },
+    { id: 'window', type: 'window', label: 'Viewport sill', x: 60, y: 40, w: 6 },
+    { id: 'shelfL', type: 'shelf', label: 'Rack (left)', x: 25, y: 44, w: 7 },
+    { id: 'shelfR', type: 'shelf', label: 'Rack (right)', x: 40.5, y: 44, w: 7 },
     { id: 'floorL', type: 'floor', label: 'Floor (left)', x: 27, y: 71, w: 12 },
     { id: 'floorR', type: 'floor', label: 'Floor (right)', x: 66, y: 71, w: 11 },
   ];
