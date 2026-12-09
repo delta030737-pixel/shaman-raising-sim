@@ -35,7 +35,10 @@
   ui.init();
   // Offline support (installable app). Skipped when the game runs as a single inlined file.
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !window.SRS_SINGLE_FILE) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(() => {}));
+    window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').then((r) => r.update()).catch(() => {}));
+    // a new version took over: reload once so the page uses the fresh files (not on first install)
+    let hadController = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } hadController = true; });
   }
   document.documentElement.classList.add('ready');
 })();
